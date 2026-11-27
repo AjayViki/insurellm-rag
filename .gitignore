@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Rebuildable vector DB
+backend/preprocessed_db/
+
+# Node
+node_modules/
+.next/
+
+.DS_Store

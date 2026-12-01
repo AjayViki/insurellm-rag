@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+openai
+chromadb
+litellm
+pydantic
+python-dotenv
+tenacity
+tqdm
